@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Projects - Project Management System</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="project_images/logo.png" alt="icon">
+            <p>TaskMaster Co</p>
+        </a>
+
+        <nav class="nav-bar">
+            <a href="home.html">Home</a>
+            <a href="features.html">Features</a>
+            <a href="solutions.html">Solutions</a>
+            <a href="resources.html">Resources</a>
+            <a href="pricing.html">Pricing</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="buttons">
+            <a href="signin.html" class="start-btn">Get Started</a>
+            <a href="login.html" class="login-btn">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="setup-container">
+            <h1 class="main-title">Let's Set Up Your Workspace</h1>
+
+            <div class="progress-section">
+                <p class="step-text">Step 1 of 3</p>
+                <div class="progress-bar-bg">
+                    <div class="progress-bar-fill" style="width: 33%;"></div>
+                </div>
+            </div>
+
+            <div class="form-content step active" data-step="1">
+                <h2 class="section-title">Create first project</h2>
+
+                <div class="input-group1">
+                    <label>Project name</label>
+                    <input type="text" placeholder="e.g. Website Redesign">
+                </div>
+
+                <div class="input-group1">
+                    <label>Project type</label>
+                    <select>
+                        <option>Select project type</option>
+                        <option>Software</option>
+                        <option>Marketing</option>
+                        <option>General</option>
+                    </select>
+                </div>
+
+                <div class="button-row">
+                    <button class="btn btn-primary" onclick="nextStep()">Next</button>
+                    <button class="btn btn-primary" onclick="goToDashboard()">Go to Dashboard</button>
+                </div>
+            </div>
+
+            <div class="form-content step" data-step="2">
+                <h2 class="section-title">Invite team members</h2>
+
+                <div class="invite-container">
+                    <div class="invite-row">
+                        <div class="input-group1">
+                            <label>Email</label>
+                            <input type="email" placeholder="Enter email">
+                        </div>
+                        <div class="input-group1">
+                            <label>Role</label>
+                            <select>
+                                <option>Select role</option>
+                                <option>Admin</option>
+                                <option>Member</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="invite-row">
+                        <div class="input-group1">
+                            <label>Email</label>
+                            <input type="email" placeholder="Enter email">
+                        </div>
+                        <div class="input-group1">
+                            <label>Role</label>
+                            <select>
+                                <option>Select role</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="button-row1">
+                    <button class="btn btn-primary btn-small" onclick="nextStep()">Skip</button>
+                    <button class="btn btn-primary btn-small" onclick="goToDashboard()">Go to Dashboard</button>
+                </div>
+            </div>
+
+            <div class="form-content step" data-step="3">
+                <h2 class="section-title">Choose workflow</h2>
+
+                <div class="workflow-selection">
+                    <button class="workflow-card" onclick="selectWorkflow(this)">Kanban</button>
+                    <button class="workflow-card" onclick="selectWorkflow(this)">List</button>
+                    <button class="workflow-card" onclick="selectWorkflow(this)">Timeline</button>
+                </div>
+
+                <div class="button-row-centered">
+                    <button class="btn btn-primary btn-centered" onclick="goToDashboard()">
+                        Go to Dashboard
+                    </button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer-container">
+        <div class="logo1">
+            <img src="project_images/footer-logo.png" alt="icon">
+            <p>TaskMaster</p>
+        </div>
+
+        <div class="footer-section footer1">
+            <a href="">Home</a>
+            <a href="">Features</a>
+            <a href="">Solutions</a>
+            <a href="">Resources</a>
+            <a href="">Pricing</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            ©2024 TaskMaster. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        let currentStep = 1;
+        const totalSteps = 3;
+
+        function nextStep() {
+            if (currentStep >= totalSteps) return;
+
+            document.querySelector(`.step[data-step="${currentStep}"]`)
+                .classList.remove("active");
+
+            currentStep++;
+
+            document.querySelector(`.step[data-step="${currentStep}"]`)
+                .classList.add("active");
+
+            updateProgress();
+        }
+
+        function updateProgress() {
+            document.querySelector(".step-text").textContent =
+                `Step ${currentStep} of ${totalSteps}`;
+
+            document.querySelector(".progress-bar-fill").style.width =
+                `${(currentStep / totalSteps) * 100}%`;
+        }
+
+        function goToDashboard() {
+            window.location.href = "admin-dashboard.html";
+        }
+    </script>
+
+    <script>
+        function selectWorkflow(selectedBtn) {
+            document.querySelectorAll(".workflow-card").forEach(btn => {
+                btn.classList.remove("active");
+            });
+
+            selectedBtn.classList.add("active");
+        }
+    </script>
+
+
+</body>
+</html>

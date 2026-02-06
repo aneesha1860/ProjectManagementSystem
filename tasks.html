@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks - Project Management System</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <div class="logo">
+            <i class="fa-solid fa-ring"></i>
+            <p>ProjectFlow</p>
+        </div>
+
+        <div class="dashboard-header">
+            <div class="search-container1">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" class="search1" placeholder="Search" />
+            </div>
+
+            <i class="fa-regular fa-bell bell-icon"></i>
+
+            <img src="project_images/profile.png" alt="">
+        </div>
+    </header>
+
+    <div class="admin-dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <img src="project_images/admin.png" alt="">
+                <h2>ProjectFlow</h2>
+            </div>
+            
+            <nav class="nav">
+                <a href="admin-dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+                <a href="projects.html"><i class="fa-regular fa-folder"></i>Projects</a>
+                <a class="active" href="#"><i class="fa-regular fa-square-check"></i>Tasks</a>
+                <a href="team.html"><i class="fa-solid fa-user-group"></i>Team</a>
+                <a href="#"><i class="fa-solid fa-display"></i>Reports</a>
+                <a href="#"><i class="fa-solid fa-gear"></i>Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main1">
+            <section class="project-section"> 
+                <h2>Tasks</h2>
+                <a href="" class="create-btn">Add New Task</a>
+            </section>
+
+            <div class="dashboard">
+                <div class="filter-group">
+                    <button class="filter-pill">
+                        Project <span class="chevron"></span>
+                    </button>
+                    <button class="filter-pill">
+                        Assignee <span class="chevron"></span>
+                    </button>
+                    <button class="filter-pill">
+                        Due Date <span class="chevron"></span>
+                    </button>
+                    <button class="filter-pill">
+                        Status <span class="chevron"></span>
+                    </button>
+                </div>
+
+                <div class="table-card">
+                    <table class="task-table1">
+                        <thead>
+                            <tr>
+                                <th>Task</th>
+                                <th>Assignee</th>
+                                <th>Due Date</th>
+                                <th>Priority</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Design landing page</td>
+                                <td class="muted">Sophia Clark</td>
+                                <td class="muted">2024-03-15</td>
+                                <td class="priority">High</td>
+                                <td class="status">In Progress</td>
+                            </tr>
+
+                            <tr>
+                                <td>Develop user authentication</td>
+                                <td class="muted">Ethan Bennett</td>
+                                <td class="muted">2024-03-20</td>
+                                <td class="priority">High</td>
+                                <td class="status">To Do</td>
+                            </tr>
+
+                            <tr>
+                                <td>Write documentation</td>
+                                <td class="muted">Olivia Harper</td>
+                                <td class="muted">2024-03-25</td>
+                                <td class="priority">Medium</td>
+                                <td class="status">Completed</td>
+                            </tr>
+
+                            <tr>
+                                <td>Test application</td>
+                                <td class="muted">Liam Carter</td>
+                                <td class="muted">2024-03-30</td>
+                                <td class="priority">Medium</td>
+                                <td class="status">In Progress</td>
+                            </tr>
+
+                            <tr>
+                                <td>Deploy to production</td>
+                                <td class="muted">Ava Mitchell</td>
+                                <td class="muted">2024-04-05</td>
+                                <td class="priority">Low</td>
+                                <td class="status">To Do</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer-container">
+        <div class="logo1">
+            <img src="project_images/footer-logo.png" alt="icon">
+            <p>TaskMaster</p>
+        </div>
+
+        <div class="footer-section footer1">
+            <a href="">Home</a>
+            <a href="">Features</a>
+            <a href="">Solutions</a>
+            <a href="">Resources</a>
+            <a href="">Pricing</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 TaskMaster. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

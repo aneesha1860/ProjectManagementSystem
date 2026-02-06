@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team Member Dashboard - Project Management System</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="project_images/logo.png" alt="icon">
+            <p>TaskMaster Co</p>
+        </a>
+
+        <div class="dashboard-header">
+            <div class="search-container1">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" class="search1" placeholder="Search" />
+            </div>
+
+            <i class="fa-regular fa-bell bell-icon"></i>
+
+            <img src="project_images/profile.png" alt="">
+        </div>
+    </header>
+
+    <div class="admin-dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <img src="project_images/admin.png" alt="">
+                <h2>ProjectFlow</h2>
+            </div>
+            
+            <nav class="nav">
+                <a class="active" href="#"><i class="fa-solid fa-house"></i>Dashboard</a>
+                <a href="projects.html"><i class="fa-regular fa-folder"></i>Projects</a>
+                <a href="#"><i class="fa-solid fa-display"></i>Reports</a>
+                <a href="#"><i class="fa-solid fa-gear"></i>Settings</a>
+            </nav>
+
+            <p class="help"><i class="fa-regular fa-circle-question"></i>Help and Docs</p>
+        </aside>
+
+        <main class="main">
+            <h1>Dashboard</h1>
+            <p class="welcome">Welcome back, Sarah</p>
+
+            <h2>Overview</h2>
+            <section class="cards">
+                <div class="card2">
+                    <span>Active Projects</span>
+                    <h3>4</h3>
+                </div>
+                <div class="card2">
+                    <span>Tasks Completed</span>
+                    <h3>28</h3>
+                </div>
+                <div class="card2">
+                    <span>Upcoming Deadlines</span>
+                    <h3>3</h3>
+                </div>
+            </section>
+
+            <h2>Task Status</h2>
+            <table class="task-table">
+                <tr>
+                    <th>Status</th>
+                    <th>Count</th>
+                </tr>
+                <tr>
+                    <td>To Do</td>
+                    <td>12</td>
+                </tr>
+                <tr>
+                    <td>In Progress</td>
+                    <td>8</td>
+                </tr>
+                <tr>
+                    <td>Done</td>
+                    <td>28</td>
+                </tr>
+            </table>
+
+            <div class="activity-feed">
+                <h2>Recent Activity</h2>
+
+                <div class="feed-item">
+                    <div class="icon-container">
+                        <span class="icon"><i class="fa-solid fa-pencil"></i></span>
+                    </div>
+                    <div class="content">
+                        <div class="title">Project Alpha: Design Review</div>
+                        <div class="time">10:00 AM</div>
+                    </div>
+                </div>
+
+                <div class="feed-item">
+                    <div class="icon-container">
+                        <span class="icon"><i class="fa-solid fa-code"></i></span>
+                    </div>
+                    <div class="content">
+                        <div class="title">Project Beta: Development Phase</div>
+                        <div class="time">2:00 PM</div>
+                    </div>
+                </div>
+
+                <div class="feed-item last">
+                    <div class="icon-container">
+                        <span class="icon"><i class="fa-solid fa-users"></i></span>
+                    </div>
+                    <div class="content">
+                        <div class="title">Project Gamma: Client Meeting</div>
+                        <div class="time">4:00 PM</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer-container">
+        <div class="logo1">
+            <img src="project_images/footer-logo.png" alt="icon">
+            <p>TaskMaster</p>
+        </div>
+
+        <div class="footer-section footer1">
+            <a href="">Home</a>
+            <a href="">Features</a>
+            <a href="">Solutions</a>
+            <a href="">Resources</a>
+            <a href="">Pricing</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 TaskMaster. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>

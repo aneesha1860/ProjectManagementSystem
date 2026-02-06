@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - Project Management System</title>
+    <link rel="stylesheet" href="project.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="title-container">
+        <a href="home.html" class="logo">
+            <img src="project_images/logo.png" alt="icon">
+            <p>TaskMaster Co</p>
+        </a>
+
+        <div class="dashboard-header">
+            <div class="search-container1">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" class="search1" placeholder="Search" />
+            </div>
+
+            <i class="fa-regular fa-bell bell-icon"></i>
+
+            <img src="project_images/profile.png" alt="">
+        </div>
+    </header>
+
+    <div class="admin-dashboard">
+        <aside class="sidebar">
+            <div class="sidebar-title">
+                <img src="project_images/admin.png" alt="">
+                <h2>ProjectFlow</h2>
+            </div>
+            
+            <nav class="nav">
+                <a href="admin-dashboard.html"><i class="fa-solid fa-house"></i>Dashboard</a>
+                <a href="projects.html"><i class="fa-regular fa-folder"></i>Projects</a>
+                <a href="tasks.html"><i class="fa-regular fa-square-check"></i>Tasks</a>
+                <a href="team.html"><i class="fa-solid fa-user-group"></i>Team</a>
+                <a href="reports.html"><i class="fa-solid fa-display"></i>Reports</a>
+                <a class="active" href=""><i class="fa-solid fa-gear"></i>Settings</a>
+            </nav>
+        </aside>
+
+        <main class="main1">
+           <div class="settings-container">
+                <h1>Settings</h1>
+                <p class="subtitle1">Manage your account and application settings</p>
+
+                <div class="card4">
+                    <h2>Profile</h2>
+
+                    <label>Name</label>
+                    <input type="text" />
+
+                    <label>Email</label>
+                    <input type="email" />
+
+                    <label>Password</label>
+                    <input type="password" />
+
+                    <br>
+
+                    <button class="primary-btn">Update Profile</button>
+                </div>
+
+                <div class="card4">
+                    <h2>Notifications</h2>
+
+                    <div class="toggle-row">
+                        <div>
+                            <strong>Email Notifications</strong>
+                            <p>Receive email notifications for project updates and task assignments</p>
+                        </div>
+                        <input type="radio">
+                    </div>
+
+                    <div class="toggle-row">
+                        <div>
+                            <strong>In-App Notifications</strong>
+                            <p>Get in-app notifications for real-time updates and alerts</p>
+                        </div>
+                        <input type="radio">
+                    </div>
+                </div>
+
+                <div class="card4">
+                    <h2>Integrations</h2>
+
+                    <div class="toggle-row">
+                        <div>
+                            <strong>Connect to Other Appss</strong>
+                            <p>Connect with your favorite tools to streamline your workflow</p>
+                        </div>
+                        <button class="secondary-btn">Connect</button>
+                    </div>
+                </div>
+
+                <div class="card4">
+                    <h2>Billing</h2>
+
+                    <div class="toggle-row">
+                        <div>
+                            <strong>Manage Subscription</strong>
+                            <p>View your current plan and billing details</p>
+                        </div>
+                        <button class="secondary-btn">View</button>
+                    </div>
+                </div>
+
+                <div class="card4">
+                    <h2>General</h2>
+
+                    <label>Language</label>
+                    <input type="text" /> <br>
+
+                    <button class="primary-btn">Save Changes</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer-container">
+        <div class="logo1">
+            <img src="project_images/footer-logo.png" alt="icon">
+            <p>TaskMaster</p>
+        </div>
+
+        <div class="footer-section footer1">
+            <a href="">Home</a>
+            <a href="">Features</a>
+            <a href="">Solutions</a>
+            <a href="">Resources</a>
+            <a href="">Pricing</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="footer-section footer2">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin"></i>
+        </div>
+
+        <div class="footer-section footer3">
+            @2024 TaskMaster. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
